@@ -1,10 +1,10 @@
 {
   "repository": "wirkung-research/bsd-frontier",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "license": "LicenseRef-PolyForm-NC-1.0.0-NoClaude",
   "engine_files": 0,
-  "file_count": 32,
-  "merkle_root": "ad0dabaea7105720a97e236516aea8d5fdb0212606bab55027d96c09313980b2",
+  "file_count": 44,
+  "merkle_root": "1ac47bfa02797bb4d4f4fca585739100e47b6ca9a578975567af938d89f043da",
   "files": [
     {
       "path": ".gitignore",
@@ -13,13 +13,13 @@
     },
     {
       "path": ".zenodo.json",
-      "bytes": 2947,
-      "sha256": "8136979cb03f3a6e4a54ac7fabba2ec25ce9acfb31ba0df095e37d1066941c18"
+      "bytes": 3108,
+      "sha256": "29282df89ec870ee4c3b33adb78e39941173cf2c532181411690d1f16cb8c2c2"
     },
     {
       "path": "CITATION.cff",
-      "bytes": 958,
-      "sha256": "2186cdba02ed4fce48225a7eb14764888b37f7885c5861efba9453fa57c3a28f"
+      "bytes": 1001,
+      "sha256": "e8bbca7d135edbf7448f4981936a6f79551f6da22127d234a0b599b3776ba4ed"
     },
     {
       "path": "LICENSE",
@@ -28,13 +28,13 @@
     },
     {
       "path": "README.md",
-      "bytes": 8059,
-      "sha256": "6e48cf94bb27aaf1f2dd9bed7de7ca621f31c5228d5565064e7c39140a6e3449"
+      "bytes": 8147,
+      "sha256": "c4ad214ef40fdef16bd30d0c5316bc1d599fe71640bbb8b9b65265e0279ddaf6"
     },
     {
       "path": "certs/verification_receipt.json",
-      "bytes": 1668,
-      "sha256": "3717dc86340d7b77e786ff7ab97f63a80fe8cfe8f669953f2298543fac82ce0a"
+      "bytes": 1891,
+      "sha256": "733bb06360fa0bcba363d467f90db04075222edd7741a6b9aeb1376e49d647fe"
     },
     {
       "path": "paper/WIRKUNG_BSD_FRONTIER_2026.md",
@@ -45,6 +45,11 @@
       "path": "paper/WIRKUNG_BSD_FRONTIER_PART2_2026.md",
       "bytes": 10423,
       "sha256": "11ba7d0f57ebede516aa71754d8775ebdff4503e712741d9786e5e6bb0e3fb6c"
+    },
+    {
+      "path": "paper/WIRKUNG_BSD_FRONTIER_PART3_2026.md",
+      "bytes": 10376,
+      "sha256": "a08f14241152103cf93ea6398de970401d6107725660fb0bd61a8db71f71c9cf"
     },
     {
       "path": "paper/Wirkung_BSD_Frontier_2026.pdf",
@@ -65,6 +70,16 @@
       "path": "paper/Wirkung_BSD_Frontier_Part2_2026.tex",
       "bytes": 24058,
       "sha256": "935610d31d42dd60ec9e17cadffa443f34e75c9ff2179fc88cb2066e82103ea5"
+    },
+    {
+      "path": "paper/Wirkung_BSD_Frontier_Part3_2026.pdf",
+      "bytes": 535168,
+      "sha256": "fd94f42162e8479a202fce9d8b9b1ecab416103d68e1dabdb2fa562093c94085"
+    },
+    {
+      "path": "paper/Wirkung_BSD_Frontier_Part3_2026.tex",
+      "bytes": 23778,
+      "sha256": "15bb5c3b0815d7a4c5ed88b432965b90b3461d7af2625878e88e0245aed042e6"
     },
     {
       "path": "proofs/BsdCasselsTateTamagawaShaCore.lean",
@@ -105,6 +120,26 @@
       "path": "proofs/BsdV2PadicSchneiderRank5Core.lean",
       "bytes": 20311,
       "sha256": "79b69ee28533c54ac2d46f1bfc9934e405b4b7f3bf013da7d9300b37ad6301f3"
+    },
+    {
+      "path": "proofs/BsdV3BaseChangeEulerCore.lean",
+      "bytes": 23044,
+      "sha256": "3f124dc24c5809d08a374e3ec59b1a75f0d92539366c8bdc00c9be063b53aaeb"
+    },
+    {
+      "path": "proofs/BsdV3MasterSynthesisCore.lean",
+      "bytes": 16311,
+      "sha256": "83d46d422dfa7fcdcb4b151b3632e640f628c3a921bca581ccb6550a0268eefe"
+    },
+    {
+      "path": "proofs/BsdV3ParityMazurTateCore.lean",
+      "bytes": 25949,
+      "sha256": "e708662ec61782b30d9ff0d0ddeea7deca82499f80e02c923631a1bbfafffd3b"
+    },
+    {
+      "path": "proofs/BsdV3Q512TaylorRank6Core.lean",
+      "bytes": 12565,
+      "sha256": "2c535081bcb3face67d31ac4cc055c26a614b367431f98e226e373d7e8652fee"
     },
     {
       "path": "proofs/lean-toolchain",
@@ -160,6 +195,31 @@
       "path": "smt2/bsd_v2_padic_schneider_z3.smt2",
       "bytes": 5237,
       "sha256": "56a315182f4fe724824b5e82f12453583bdea2e1400de0e501b9335b0df71aa4"
+    },
+    {
+      "path": "smt2/bsd_v3_basechange_euler_z3.smt2",
+      "bytes": 8147,
+      "sha256": "a3f33143723247c53022be6ea1978c9bb72fe1e1d28ea333810dae17da0c91a9"
+    },
+    {
+      "path": "smt2/bsd_v3_master_synthesis_z3.smt2",
+      "bytes": 7205,
+      "sha256": "97c220b8c82a016e848534dd133fff59adba36d4bcbd78fa03dc7fd6235e1d48"
+    },
+    {
+      "path": "smt2/bsd_v3_parity_mt_z3.smt2",
+      "bytes": 8609,
+      "sha256": "81cf4c1c845a7ff59fe182758fc9f008ddb790486b71763428f0953684a9b756"
+    },
+    {
+      "path": "smt2/bsd_v3_q512_bitvec_bwz.smt2",
+      "bytes": 4007,
+      "sha256": "4410a6892a51978fcc7eda8be5172ab14e0ae23b38ff891b63ac1e9191e69932"
+    },
+    {
+      "path": "smt2/bsd_v3_q512_rank6_z3.smt2",
+      "bytes": 5339,
+      "sha256": "3cf8dae83a891776d9dcb68fb2dda9da289044907c69619e175d2986c3c4e81d"
     },
     {
       "path": "verify_all.sh",

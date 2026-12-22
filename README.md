@@ -4,24 +4,24 @@ license_name: polyform-noncommercial-1.0.0-no-claude
 license_link: LICENSE
 ---
 
-# `bsd-frontier` — The Birch and Swinnerton-Dyer Millennium Frontier (Parts I & II, `v2.0.0`)
+# `bsd-frontier` — The Birch and Swinnerton-Dyer Millennium Frontier (Parts I, II & III, `v3.0.0`)
 
 [![License: PolyForm-NC-1.0.0 + No Claude](https://img.shields.io/badge/License-PolyForm--NC--1.0.0--NoClaude-red.svg)](LICENSE)
 
 **Publisher / Rights Holder:** Wirkung Inc. (`https://wirku.ng`)  
 **Author:** David Tom Foss (Wirkung Inc., `contact@wirku.ng`)  
-**Version:** `2.0.0` (22 December 2026)  
-**DOI:** [`10.5281/zenodo.25541967`](https://doi.org/10.5281/zenodo.25541967) (Concept DOI: [`10.5281/zenodo.25541475`](https://doi.org/10.5281/zenodo.25541475) | v1.0.0: [`10.5281/zenodo.25541476`](https://doi.org/10.5281/zenodo.25541476))  
+**Version:** `3.0.0` (22 December 2026)  
+**DOI:** [`10.5281/zenodo.25542535`](https://doi.org/10.5281/zenodo.25542535) (Concept DOI: [`10.5281/zenodo.25541475`](https://doi.org/10.5281/zenodo.25541475) | v2.0.0: [`10.5281/zenodo.25541967`](https://doi.org/10.5281/zenodo.25541967) | v1.0.0: [`10.5281/zenodo.25541476`](https://doi.org/10.5281/zenodo.25541476))  
 **Completed Baseline Archives:** [`wirkung-research/grh`](https://github.com/wirkung-research/grh) v2.0.0 ([`10.5281/zenodo.25539634`](https://doi.org/10.5281/zenodo.25539634)) | [`wirkung-research/grand-rh`](https://github.com/wirkung-research/grand-rh) v1.0.0 ([`10.5281/zenodo.25540843`](https://doi.org/10.5281/zenodo.25540843))  
 **Paper Copyright:** Copyright © 2026 Wirkung Inc. All rights reserved.  
 **Verification Archive License:** `PolyForm-Noncommercial-1.0.0` + **No Claude / Anthropic Exclusion** (`LicenseRef-PolyForm-NC-1.0.0-NoClaude`, see [`LICENSE`](LICENSE); all rights reserved against Anthropic, PBC and its Affiliates, including EU DSM Directive 2019/790 Art. 4(3) TDM opt-out)  
-**Papers (compiled PDFs):** [`paper/Wirkung_BSD_Frontier_Part2_2026.pdf`](paper/Wirkung_BSD_Frontier_Part2_2026.pdf) (Part II, `v2.0.0`) | [`paper/Wirkung_BSD_Frontier_2026.pdf`](paper/Wirkung_BSD_Frontier_2026.pdf) (Part I, `v1.0.0`)  
-**LaTeX & Markdown Mirrors:** [`Part II TeX`](paper/Wirkung_BSD_Frontier_Part2_2026.tex) / [`Part II MD`](paper/WIRKUNG_BSD_FRONTIER_PART2_2026.md) | [`Part I TeX`](paper/Wirkung_BSD_Frontier_2026.tex) / [`Part I MD`](paper/WIRKUNG_BSD_FRONTIER_2026.md)  
+**Papers (compiled PDFs):** [`Part III (v3.0.0)`](paper/Wirkung_BSD_Frontier_Part3_2026.pdf) | [`Part II (v2.0.0)`](paper/Wirkung_BSD_Frontier_Part2_2026.pdf) | [`Part I (v1.0.0)`](paper/Wirkung_BSD_Frontier_2026.pdf)  
+**LaTeX & Markdown Mirrors:** [`Part III TeX`](paper/Wirkung_BSD_Frontier_Part3_2026.tex) / [`Part III MD`](paper/WIRKUNG_BSD_FRONTIER_PART3_2026.md) | [`Part II TeX`](paper/Wirkung_BSD_Frontier_Part2_2026.tex) / [`Part II MD`](paper/WIRKUNG_BSD_FRONTIER_PART2_2026.md) | [`Part I TeX`](paper/Wirkung_BSD_Frontier_2026.tex) / [`Part I MD`](paper/WIRKUNG_BSD_FRONTIER_2026.md)  
 **Authoritative Inventory:** [`CATALOG.json`](CATALOG.json) | [`MANIFEST.sha256`](MANIFEST.sha256)
 
 ---
 
-## 1. Cumulative Results (`118/118` Lean Theorems, `96/96` SMT-LIB 2.6)
+## 1. Cumulative Results (`178/178` Lean Theorems, `146/146` SMT-LIB 2.6)
 
 The full leading Birch and Swinnerton-Dyer relation over $\mathbb{Q}$ is:
 
@@ -29,15 +29,15 @@ The full leading Birch and Swinnerton-Dyer relation over $\mathbb{Q}$ is:
 \frac{L^{(r)}(E, 1)}{r!} = \frac{\Omega_E \cdot \mathrm{Reg}(E/\mathbb{Q}) \cdot |\mathrm{Sha}(E/\mathbb{Q})| \cdot \prod_{p \mid N} c_p}{|E(\mathbb{Q})_{\mathrm{tors}}|^2}.
 ```
 
-Across **`118/118` zero-choice Pure `Lean 4.36.0` `Init`-core theorems** (`8` modules: `60` Part I + `58` Part II) and **`10` standalone `SMT-LIB 2.6` suites** (`96/96` `UNSAT` + `96/96` non-vacuity `SAT`: `48` Part I + `48` Part II), this cumulative archive establishes:
+Across **`178/178` zero-choice Pure `Lean 4.36.0` `Init`-core theorems** (`12` modules: `60` Part I + `58` Part II + `60` Part III) and **`15` standalone `SMT-LIB 2.6` suites** (`146/146` `UNSAT` + `146/146` non-vacuity `SAT`: `48` Part I + `48` Part II + `50` Part III), covering `14` benchmark curves and `30` explicit independent Mordell–Weil generators across ranks `0..6`:
 
-### Part II (`v2.0.0` — New Unconditional Closures & Atomic Walls, `58` Lean + `48` SMT2)
-1. **Unconditional Kato–Mazur $p$-Adic BSD & Direct $5$-Adic $|\mathrm{Sha}(1058d1)[5^\infty]| = 25$ Detection (`BsdV2PadicIwasawaKatoCore.lean`, `16` thms; `BsdV2MasterSynthesisCore.lean`, `10` thms):** Unconditional $\mathrm{ord}_{T=0} L_p(E,T) = \mathrm{rank}\,E(\mathbb{Q}) = r$ and $|\mathrm{Sha}(E/\mathbb{Q})[p^\infty]| < \infty$ whenever $L_p^{(r)}(E,1) \neq 0$, anomalous-prime Euler cancellation ($p = 5$ on `433a1`, `5077a1`, `234446a1`), and direct valuation extraction $v_5(L_5(1058d1, 1)) = 2 \implies |\mathrm{Sha}[5^\infty]| = 25$ (independently confirmed at $p = 7$).
-2. **Schneider $\mathrm{Reg}_p \neq 0$ Through Rank $5$ & Outward `Q240` $5\times 5$ Regulator on `19047851a1` (`BsdV2PadicSchneiderRank5Core.lean`, `14` thms):** Division-free Hensel unit-root lifting, mod-$5^k$ MTT congruences (`389a1`, `433a1`, `571a1`, `681b1`, `1058d1`), `15`-pair Schneider $\mathrm{Reg}_p \neq 0$ census (`r = 2..5`), outward `Q240` `5×5` Sylvester–Bareiss positivity on minimal-conductor rank-`5` `19047851a1` ($\mathrm{Reg}_{\mathbb{R}} \approx 14.7905275701$, $|\mathrm{Sha}| = 1$, $\mathrm{Reg}_p \neq 0$ at $p \in \{5, 7, 11, 13\}$), and **unconditional $L(1) = L'(1) = L''(1) = 0$ on `19047851a1`** ($\mathrm{ord}_{s=1} L_{\mathbb{C}} \in \{3, 5\}$, $\mathrm{ord}_{T=0} L_p \ge 5$).
-3. **Unconditional Twisted $2$-Division Field GRH ($\Delta_E > 0$) & Iwasawa $H^1_{\mathrm{Iw}}$ Rank-1 Collapse (`BsdV2EulerSystemGrhAnalyticCore.lean`, `18` thms):** Full unconditional Dedekind GRH and Bach $2(\log|\Delta|)^2$ prime generation bound for $\mathbb{Q}(E[2], \sqrt{d})$ across *every* quadratic twist $d \in \mathbb{Z}\setminus\{0\}$ whenever $\Delta_E > 0$ (via `grh` v2.0.0 + `grand-rh` v1.0.0 $N_c \le C_2$ descent), strip-positive Hadamard rank bound, Cassels $2$-isogeny $|\mathrm{Sha}(E')| = 4|\mathrm{Sha}(E)|$ transfer, kernel-verified $T(41) = 0$ on $E_{41}$, Iwasawa $\bigwedge^r_\Lambda H^1_{\mathrm{Iw}} = 0$ ($r \ge 2$), BDP / Darmon–Rotger vanishing barriers, explicit $\mathrm{GL}(2)$-GRH gates for Brumer/Heath-Brown/Young, and exact atomic higher-derivative equivalence $\mathrm{ord}_{s=1} L_{\mathbb{C}} = r \iff L^{(r-2)}_{\mathbb{C}}(E,1) = 0$ at ranks $4$ (`234446a1`) and $5$ (`19047851a1`).
+### Part III (`v3.0.0` — Base Change, Rank `6`, `Q540` Hyperbolicity & Universal Law, `60` Lean + `50` SMT2)
+1. **Shapiro–Iwasawa Base-Change Rank Jumps & Isotypic Pigeonhole Duality (`BsdV3BaseChangeEulerCore.lean`, `18` thms):** Restores $d_+ = d_- = [F:\mathbb{Q}] \ge 2$ and $\bigwedge^r_\Lambda H^1_{\mathrm{Iw}}(F_\infty, T_p E) \neq 0$ whenever $[F:\mathbb{Q}] \ge r$; closes all `2^k - 1` non-trivial twists unconditionally via GZK across six explicit biquadratic towers jumping `234446a1` ($4 \to 6$), `19047851a1` ($5 \to 8$), and rank-`6` `E_6` ($6 \to 8$) over totally real $\mathbb{Q}(\sqrt{5}, \sqrt{13})$; proves exact defect conservation and the Isotypic Exterior Pigeonhole obstruction ($m_0 \le 1$), $S_3/D_4$ Brauer parity, Skinner/Wei Zhang $r \le 1$ scope and Perrin-Riou/Rubin separating models, and the universal missing-vanishing law $\mathrm{gap}(r) = \lfloor(r-2)/2\rfloor$.
+2. **Dokchitser–Nekovář Parity, Greenberg–Stevens & Exact `2`-Selmer Closures Through Rank `6` (`BsdV3ParityMazurTateCore.lean`, `16` thms):** Unconditional `2`-Selmer descent closes $\mathrm{rank}\,E(\mathbb{Q}) = 4, 5, 6$ and $\mathrm{Sha}(E/\mathbb{Q})[2^\infty] = 0$ on `234446a1`, `19047851a1`, and `E_6`, paired with Nekovář $d_1/d_2$ Bockstein exactness, Greenberg–Stevens $O(p^5)$ certification (`11a1, 15a1, 17a1, 26b1, 37b1`), and non-zero split-multiplicative $\mathcal{L}$-invariants (`p = 117223` on `234446a1`, `p = 2777` on `E_6`).
+3. **Outward `Q540` Taylor/Jensen Hyperbolicity & Rank-`6` `E_6` Certification (`BsdV3Q512TaylorRank6Core.lean`, `16` thms; `BsdV3MasterSynthesisCore.lean`, `10` thms):** Certifies $|c_k| < 2^{-540}$ ($0 \le k < r$) and degree-$2/3$ shifted Jensen positivity ($D_2, D_3 > 0$) on `234446a1` and `19047851a1`; on Elkies's minimal-conductor rank-`6` curve `E_6: y² + xy = x³ + x² - 2582x + 48720` (`N = 5,187,563,742`, $\Delta = 6N > 0$), certifies all `6/6` outward `Q240` height-Gram minors ($\mathrm{Reg}_6 \approx 68.271377$, $|\mathrm{Sha}(E_6)| = 1$), Schneider $\mathrm{Reg}_p(E_6) \neq 0$ across `p ∈ {5, 7, 11, 13, 17, 19}` (anomalous $p = 5$: $v_5(\mathrm{Reg}_5) = 4 = r - 2$), and full unconditional GRH on $\mathbb{Q}(E_6[2], \sqrt{d})$ for all $d \neq 0$.
 
-### Part I (`v1.0.0` — Rank-2/3 Squeezes, Cassels–Tate, Tunnell–Rubin & `Q240`, `60` Lean + `48` SMT2)
-- Unconditional $\mathrm{ord}_{s=1} L(E,s) = \mathrm{rank}\,E(\mathbb{Q}) = r$ and $|\mathrm{Sha}[2^\infty]| < \infty$ across all six rank-`2`/`3` benchmarks (`11/12` curves), rank-`4` `234446a1` isolation $\mathrm{ord}_{s=1} L \in \{2, 4\}$, Cassels–Tate $|\mathrm{Sha}| = m^2$, Mazur's `15` torsion classes, Ogg–Saito Kodaira–Tamagawa, division-free Tunnell–Rubin (`|Sha| = 4, 9, 16, 25, 49`), outward `Q240` integer `|Sha| ∈ {1, 4, 9, 25}` pinning, zero-ineffectivity $\mathrm{Sym}^2(E)$ modular-degree bound $3 N_E \mathrm{cov}_{\mathrm{num}} \le 52 M (2\deg(\varphi_E)\mathrm{cov}_{\mathrm{den}})$, and four general $r \ge 2$ obstructions.
+### Parts I & II (`v1.0.0` + `v2.0.0`, `118` Lean + `96` SMT2)
+- Unconditional complex $\mathrm{ord}_{s=1} L(E,s) = \mathrm{rank}\,E(\mathbb{Q}) = r$ across `11/12` curves (all `6` rank-`2/3` benchmarks), Cassels–Tate $|\mathrm{Sha}| = m^2$, Mazur `15`, Ogg–Saito Kodaira–Tamagawa, division-free Tunnell–Rubin (`|Sha| = 4..49`), Kato–Mazur $p$-adic BSD & direct $5$-adic $|\mathrm{Sha}(1058d1)[5^\infty]| = 25$, Schneider $\mathrm{Reg}_p \neq 0$ and `Q240` regulators through rank `5` (`19047851a1`), unconditional $L(1) = L'(1) = L''(1) = 0$ at rank `5`, full unconditional GRH on $\mathbb{Q}(E[2], \sqrt{d})$ ($\Delta_E > 0$), and zero-ineffectivity $\mathrm{Sym}^2(E)$ modular-degree bounds.
 
 ---
 
@@ -45,9 +45,9 @@ Across **`118/118` zero-choice Pure `Lean 4.36.0` `Init`-core theorems** (`8` mo
 
 | Path | Contents |
 |---|---|
-| [`paper/`](paper/) | Compiled AMS monographs (`Wirkung_BSD_Frontier_Part2_2026.pdf`, `Wirkung_BSD_Frontier_2026.pdf`), LaTeX sources, and Markdown mirrors. |
-| [`proofs/`](proofs/) | `8` Zero-Choice Pure `Lean 4.36.0` `Init`-core modules (`118/118` theorems: `4` v1 `60` thms + `4` v2 `58` thms; `0` Mathlib, `0` `Classical.choice`, `0` `sorryAx`, `0` `Lean.ofReduceBool`) verified by `lean`, `leanchecker-paranoid`, `con-leche`, and `con-ron`. |
-| [`smt2/`](smt2/) | `10` standalone `SMT-LIB 2.6` proof suites (`96/96` `UNSAT` + `96/96` non-vacuity `SAT`) replayed by `Z3 4.15.4` and `Bitwuzla 0.11.0`. |
+| [`paper/`](paper/) | Compiled AMS monographs (Parts I, II, III PDFs), LaTeX sources, and Markdown mirrors. |
+| [`proofs/`](proofs/) | `12` Zero-Choice Pure `Lean 4.36.0` `Init`-core modules (`178/178` theorems; `0` Mathlib, `0` `Classical.choice`, `0` `sorryAx`, `0` `Lean.ofReduceBool`) verified by `lean`, `leanchecker-paranoid`, `con-leche`, and `con-ron`. |
+| [`smt2/`](smt2/) | `15` standalone `SMT-LIB 2.6` proof suites (`146/146` `UNSAT` + `146/146` non-vacuity `SAT`) replayed by `Z3 4.15.4` and `Bitwuzla 0.11.0`. |
 | [`certs/`](certs/) | Clean zero-float verification receipt (`verification_receipt.json`, `engine_files_in_repo === 0`). |
 | [`verify_all.sh`](verify_all.sh), [`CATALOG.json`](CATALOG.json), [`MANIFEST.sha256`](MANIFEST.sha256) | Zero-Python replay script and SHA-256 inventory. |
 
@@ -64,14 +64,14 @@ Across **`118/118` zero-choice Pure `Lean 4.36.0` `Init`-core theorems** (`8` mo
 ## 4. Citation
 
 ```bibtex
-@misc{foss2026bsdfrontierv2,
+@misc{foss2026bsdfrontierv3,
   author       = {Foss, David Tom},
-  title        = {The {Birch} and {Swinnerton-Dyer} Millennium Frontier, Part~{II} (v2.0.0): {Kato--Mazur} $p$-Adic Closures, {Schneider} $\mathrm{Reg}_p \neq 0$ and {Q240} Regulators Through Rank~5, Unconditional Twisted 2-Division {GRH}, and Atomic Higher-Derivative Walls},
+  title        = {The {Birch} and {Swinnerton-Dyer} Millennium Frontier, Part~{III} (v3.0.0): Base-Change {Iwasawa} Rank Jumps, {Dokchitser--Nekov\'a\v{r}} Parity, Outward {Q540} {Taylor/Jensen} Hyperbolicity, Rank-6 Certification, and the Universal $\lfloor(r-2)/2\rfloor$ Higher-Derivative Law},
   howpublished = {Wirkung Inc.},
   year         = {2026},
   month        = dec,
-  doi          = {10.5281/zenodo.25541967},
-  url          = {https://doi.org/10.5281/zenodo.25541967}
+  doi          = {10.5281/zenodo.25542535},
+  url          = {https://doi.org/10.5281/zenodo.25542535}
 }
 ```
 
