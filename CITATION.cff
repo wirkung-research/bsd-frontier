@@ -1,24 +1,23 @@
 cff-version: 1.2.0
 message: "If you use this monograph, formal Lean 4.36.0 Init-core proofs, SMT-LIB 2.6 obligations, or zero-float verification archive, please cite it using the metadata below."
-title: "The Birch and Swinnerton-Dyer Millennium Frontier: Unconditional Rank-2/3 Equality Squeezes, Cassels-Tate Squareness, Outward Q240 Height-Gram Regulators up to Rank 4, Effective GL(2) No-Siegel-Zero Payoffs, and Exact Higher-Rank Obstructions"
+title: "The Birch and Swinnerton-Dyer Millennium Frontier (v2.0.0): Rank-2/3 Squeezes, Cassels-Tate Squareness, Kato-Mazur p-Adic Closures, Schneider Reg_p != 0 and Q240 Regulators Through Rank 5, Twisted 2-Division GRH, and Atomic Higher-Derivative Walls"
 authors:
   - family-names: "Foss"
     given-names: "David Tom"
     affiliation: "Wirkung Inc."
     email: "contact@wirku.ng"
-doi: "10.5281/zenodo.25541476"
+doi: "10.5281/zenodo.25541967"
 repository-code: "https://github.com/wirkung-research/bsd-frontier"
 url: "https://wirku.ng"
 license: "LicenseRef-PolyForm-NC-1.0.0-NoClaude"
 date-released: "2026-12-22"
-version: "1.0.0"
+version: "2.0.0"
 keywords:
   - birch-swinnerton-dyer
-  - elliptic-curves
-  - higher-rank
-  - tate-shafarevich
+  - padic-bsd
+  - kato-mazur-iwasawa
+  - schneider-regulator
+  - rank-5-elliptic-curves
   - cassels-tate
-  - neron-tate-regulator
-  - tunnell-rubin
   - lean4
   - smt-lib2
