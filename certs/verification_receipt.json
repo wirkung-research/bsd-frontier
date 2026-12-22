@@ -1,0 +1,39 @@
+{
+  "schema": "wirkung_cleanroom_verification_receipt_v1",
+  "repository": "wirkung-research/bsd-frontier",
+  "version": "1.0.0",
+  "date": "2026-12-22",
+  "author": "David Tom Foss",
+  "publisher": "Wirkung Inc. (https://wirku.ng)",
+  "doi": "10.5281/zenodo.25541476",
+  "baseline_dois": ["10.5281/zenodo.25539634", "10.5281/zenodo.25540843"],
+  "license": "LicenseRef-PolyForm-NC-1.0.0-NoClaude",
+  "engine_files_in_repo": 0,
+  "lean_verification": {
+    "toolchain": "Lean 4.36.0 (Init-core only, zero Mathlib)",
+    "modules": 4,
+    "public_theorems": 60,
+    "forbidden_axioms": 0,
+    "kernels": ["lean", "leanchecker-paranoid", "con-leche", "con-ron"],
+    "bundle_declarations_verified": 58993
+  },
+  "smt2_verification": {
+    "format": "SMT-LIB 2.6",
+    "suites": 5,
+    "z3_version": "4.15.4",
+    "z3_unsat": 42,
+    "bitwuzla_version": "0.11.0",
+    "bitwuzla_unsat": 6,
+    "total_unsat": 48,
+    "non_vacuity_sat": 48
+  },
+  "zero_float_certification": {
+    "hw_fp_insns": 0,
+    "raw_div_insns": 0,
+    "forbidden_libs": 0,
+    "benchmark_curves": 12,
+    "unconditional_rank_equality_curves": 11,
+    "sylvester_minors_verified": 19,
+    "sha_exact_values_pinned": [1, 4, 9, 25]
+  }
+}

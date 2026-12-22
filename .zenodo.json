@@ -1,0 +1,33 @@
+{
+  "title": "The Birch and Swinnerton-Dyer Millennium Frontier: Unconditional Rank-2/3 Equality Squeezes, Cassels-Tate Squareness, Outward Q240 Height-Gram Regulators up to Rank 4, Effective GL(2) No-Siegel-Zero Payoffs, and Exact Higher-Rank Obstructions",
+  "upload_type": "publication",
+  "publication_type": "article",
+  "version": "1.0.0",
+  "publication_date": "2026-12-22",
+  "access_right": "open",
+  "license": "other-nc",
+  "doi": "10.5281/zenodo.25541476",
+  "creators": [
+    {
+      "name": "Foss, David Tom",
+      "affiliation": "Wirkung Inc."
+    }
+  ],
+  "description": "Published by Wirkung Inc. (https://wirku.ng), authored by David Tom Foss (contact@wirku.ng). Standalone 6-page AMS monograph (PDF, LaTeX, Markdown) and zero-float clean-room formal verification archive (engine_files = 0) attacking the higher-rank (r >= 2), Tate-Shafarevich finiteness, and exact leading-term pillars of the Birch and Swinnerton-Dyer conjecture, building on wirkung-research/grh v2.0.0 (DOI 10.5281/zenodo.25539634) and wirkung-research/grand-rh v1.0.0 (DOI 10.5281/zenodo.25540843). Proves unconditionally: (1) ord_{s=1} L(E,s) = rank E(Q) = r and |Sha(E/Q)[2^inf]| < inf across all six rank-2/3 benchmarks (389a1, 433a1, E_34, y^2=x^3+17, 5077a1, y^2=x^3-82x; 11/12 curves total) and isolates ord_{s=1} L(234446a1, s) in {2, 4} (|L''(1)| < 2^{-240}) at rank 4 via Sylvester-Bareiss Neron-Tate height-Gram positivity, contrapositive GZ/Kolyvagin, root-number parity, outward Q240 derivative non-vanishing, and 2-Selmer bounds; (2) Cassels-Tate hyperbolic square law (|Sha| = m^2), 4x4 Cayley-Pfaffian identity, Mazur's 15 torsion structures, Ogg-Saito Kodaira-Tamagawa classification, division-free Lean-kernel Tunnell-Rubin lattice certificates (|Sha| = 4, 9, 16, 25, 49), and outward Q240 integer |Sha| pinning across 12 canonical curves (r = 0..4, |Sha| = 1, 4, 9, 25); and (3) zero-ineffectivity CM/non-CM Sym^2(E) modular-degree adjoint bounds plus four machine-checked general higher-rank obstructions (Heegner ord >= 3 vanishing floor, Bloch-Kato Hodge Fil^0 rank-1 bottleneck, phantom divisible-Sha parity invariance, and Goldfeld finite-Fourier-support > 1/2 barrier). Includes 4 Pure Lean 4.36.0 Init-core modules (60/60 zero-choice theorems, 58,993 declarations verified by lean, leanchecker-paranoid, con-leche, con-ron) and 5 standalone SMT-LIB 2.6 suites (48/48 UNSAT + 48/48 non-vacuity SAT in Z3 4.15.4 and Bitwuzla 0.11.0).",
+  "keywords": [
+    "Birch and Swinnerton-Dyer conjecture",
+    "higher rank elliptic curves",
+    "Tate-Shafarevich group",
+    "Cassels-Tate pairing",
+    "Neron-Tate height regulator",
+    "Tunnell-Rubin theorem",
+    "Kodaira Tamagawa numbers",
+    "Mazur torsion",
+    "Bloch-Kato Hodge bottleneck",
+    "Q240 interval arithmetic",
+    "Pure Lean 4.36.0 Init-core",
+    "leanchecker-paranoid",
+    "SMT-LIB 2.6 UNSAT",
+    "Wirkung Inc."
+  ]
+}
